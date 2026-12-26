@@ -55,7 +55,8 @@ time-series methods.
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/pakistan_eda.ipynb
+python eda.py                                # script version
+jupyter notebook notebooks/pakistan_eda.ipynb  # notebook version
 ```
 
 ## ⚠️ Limitations
