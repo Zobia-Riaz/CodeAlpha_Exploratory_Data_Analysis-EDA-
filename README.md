@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🇵🇰 Exploratory Data Analysis: Pakistan's Energy, Electricity and CO₂
+#  Exploratory Data Analysis: Pakistan's Energy, Electricity and CO₂
 
 **CodeAlpha Data Analytics Internship · EDA task**
 
@@ -11,7 +11,7 @@
 41 years (1985–2025) of national data for Pakistan. Full analysis with outputs:
 **[notebooks/pakistan_eda.ipynb](notebooks/pakistan_eda.ipynb)**
 
-## ❓ Questions and answers
+##  Questions and answers
 
 | Question | Answer |
 |---|---|
@@ -21,7 +21,7 @@
 | Does CO₂ follow GDP year to year? | Weakly, and not significantly in this sample |
 | Data problems? | Uneven coverage, missing recent values, trended series, small sample |
 
-## 🧪 Hypothesis tests (Holm-corrected, α = 0.05)
+##  Hypothesis tests (Holm-corrected, α = 0.05)
 
 | Hypothesis | Effect | Adjusted p | Result |
 |---|---|---|---|
@@ -31,7 +31,7 @@
 
 "Not supported" means the data is not strong enough to show an effect, not that none exists.
 
-## 📊 Charts
+##  Charts
 
 ![Electricity mix](images/03_electricity_mix.png)
 ![Growth](images/02_growth_index.png)
@@ -42,7 +42,7 @@
 | ![](images/05_anomalies.png) | ![](images/06_distributions.png) |
 | ![](images/07_correlations.png) | ![](images/08_hypotheses.png) |
 
-## 🔍 Data checks
+##  Data checks
 
 No duplicate years, gaps or negative values. Electricity sources add up to the reported total,
 and CO₂ components add up to total CO₂.
@@ -51,7 +51,7 @@ and CO₂ components add up to total CO₂.
 in 2000; some 2025 values are missing; levels are strongly trended, so use annual changes or
 time-series methods.
 
-## 🚀 Run it
+##  Run it
 
 ```bash
 pip install -r requirements.txt
@@ -59,7 +59,7 @@ python eda.py                                # script version
 jupyter notebook notebooks/pakistan_eda.ipynb  # notebook version
 ```
 
-## ⚠️ Limitations
+##  Limitations
 
 National annual totals only. Results show associations, not causes. CO₂ covers fossil fuels and industry.
 
@@ -68,6 +68,6 @@ National annual totals only. Results show associations, not causes. CO₂ covers
 [Our World in Data energy](https://github.com/owid/energy-data) and [CO₂](https://github.com/owid/co2-data)
 datasets, CC BY 4.0, filtered to Pakistan and selected columns. Underlying sources are listed in those repositories.
 
-## 👩‍💻 Author
+##  Author
 
 **Zobia Riaz** · [GitHub](https://github.com/Zobia-Riaz)
