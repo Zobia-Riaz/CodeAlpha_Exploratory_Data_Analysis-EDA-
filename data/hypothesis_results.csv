@@ -1,0 +1,4 @@
+hypothesis,test,effect,p_value,p_holm,supported
+H1 GDP vs CO2 growth,Spearman,rho = 0.27,0.09978904571205968,0.09978904571205968,False
+H2 coal share higher 2017-25,Mann-Whitney U,median 0.1% -> 15.4%,2.1003235111818932e-05,6.30097053354568e-05,True
+H3 CO2 growth changed,Mann-Whitney U,median 4.9% -> 1.2%,0.04760484558700194,0.09520969117400388,False
